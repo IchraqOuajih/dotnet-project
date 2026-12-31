@@ -1,3 +1,7 @@
 <Solution>
-  <Project Path="dotnet-project.csproj" />
+  <Folder Name="/Web/">
+    <Project Path="Web/dotnet-project.csproj" />
+  </Folder>
+  <Project Path="BLL/BLL.csproj" />
+  <Project Path="DAL/DAL.csproj" />
 </Solution>
